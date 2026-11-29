@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-25T11:51:24.306Z",
-  "totalVideos": 430,
+  "updatedAt": "2026-11-29T08:51:43.667Z",
+  "totalVideos": 435,
   "videos": [
     {
       "chapterId": "level-0/anatomy-of-a-java-program",
@@ -21,8 +21,9 @@
       "renderedAt": "2026-11-24T17:31:00.153Z",
       "youtubeId": "TxRLlg0wGbU",
       "youtubeUrl": "https://www.youtube.com/shorts/TxRLlg0wGbU",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-27T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-27T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:17.314Z"
     },
     {
       "chapterId": "level-0/anatomy-of-a-java-program",
@@ -43,8 +44,9 @@
       "renderedAt": "2026-11-24T17:22:12.661Z",
       "youtubeId": "Dpcz_H5lR4Y",
       "youtubeUrl": "https://www.youtube.com/shorts/Dpcz_H5lR4Y",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-27T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-27T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:18.849Z"
     },
     {
       "chapterId": "level-0/anatomy-of-a-java-program",
@@ -65,8 +67,9 @@
       "renderedAt": "2026-11-24T17:23:54.887Z",
       "youtubeId": "AzhiZ6NB1ew",
       "youtubeUrl": "https://www.youtube.com/shorts/AzhiZ6NB1ew",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-27T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-27T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:20.490Z"
     },
     {
       "chapterId": "level-0/arrays-2d-matrices",
@@ -354,8 +357,9 @@
       "renderedAt": "2026-11-24T18:01:06.734Z",
       "youtubeId": "wQ5PsX5VIgc",
       "youtubeUrl": "https://www.youtube.com/shorts/wQ5PsX5VIgc",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-26T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-26T11:00:00.000Z",
+      "publishedAt": "2026-11-26T14:11:25.741Z"
     },
     {
       "chapterId": "level-0/git-version-control",
@@ -376,8 +380,9 @@
       "renderedAt": "2026-11-24T18:02:51.896Z",
       "youtubeId": "xvcKA1R01e4",
       "youtubeUrl": "https://www.youtube.com/shorts/xvcKA1R01e4",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-26T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-26T11:00:00.000Z",
+      "publishedAt": "2026-11-26T14:11:27.505Z"
     },
     {
       "chapterId": "level-0/git-version-control",
@@ -398,8 +403,9 @@
       "renderedAt": "2026-11-24T18:04:42.847Z",
       "youtubeId": "amntV017eNQ",
       "youtubeUrl": "https://www.youtube.com/shorts/amntV017eNQ",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-26T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-26T11:00:00.000Z",
+      "publishedAt": "2026-11-26T14:11:29.140Z"
     },
     {
       "chapterId": "level-0/intro-to-oops",
@@ -508,8 +514,9 @@
       "renderedAt": "2026-11-24T19:40:05.121Z",
       "youtubeId": "c6eirpSYnQc",
       "youtubeUrl": "https://www.youtube.com/shorts/c6eirpSYnQc",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-28T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-28T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:22.127Z"
     },
     {
       "chapterId": "level-0/variables-and-data-types",
@@ -530,8 +537,9 @@
       "renderedAt": "2026-11-24T19:41:40.833Z",
       "youtubeId": "Q4QJdolYlIs",
       "youtubeUrl": "https://www.youtube.com/shorts/Q4QJdolYlIs",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-28T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-28T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:23.867Z"
     },
     {
       "chapterId": "level-0/variables-and-data-types",
@@ -552,8 +560,9 @@
       "renderedAt": "2026-11-24T19:43:20.049Z",
       "youtubeId": "cakalALxe6I",
       "youtubeUrl": "https://www.youtube.com/shorts/cakalALxe6I",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-28T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-28T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:25.499Z"
     },
     {
       "chapterId": "level-0/variables-and-data-types",
@@ -574,8 +583,9 @@
       "renderedAt": "2026-11-24T19:45:01.892Z",
       "youtubeId": "mGNGRRMvTJE",
       "youtubeUrl": "https://www.youtube.com/shorts/mGNGRRMvTJE",
-      "youtubeStatus": "unlisted",
-      "scheduledPublishAt": "2026-11-28T11:00:00.000Z"
+      "youtubeStatus": "public",
+      "scheduledPublishAt": "2026-11-28T11:00:00.000Z",
+      "publishedAt": "2026-11-28T15:39:27.210Z"
     },
     {
       "chapterId": "level-1/abstraction",
@@ -4602,6 +4612,96 @@
       "roadmapUrl": "https://ravishankar2463.github.io/java_hub/roadmap/level-7/full-text-search-with-elasticsearch",
       "branchName": "topic/level-7/full-text-search-with-elasticsearch",
       "renderedAt": "2026-11-24T23:34:34.847Z"
+    },
+    {
+      "chapterId": "level-7/hibernate-performance-tuning",
+      "level": "level-7",
+      "slug": "hibernate-performance-tuning",
+      "chapterTitle": "Hibernate Performance Tuning",
+      "partNumber": 1,
+      "totalParts": 5,
+      "partSlug": "part-1-eager-trap-and-n-plus-one",
+      "partTitle": "The EAGER Fetching Trap & N+1 Queries",
+      "format": "shorts",
+      "durationSec": 54.4,
+      "file": "level-7/hibernate-performance-tuning/part-1-eager-trap-and-n-plus-one.mp4",
+      "videoUrl": "https://github.com/ravishankar2463/java_hub_resources/releases/download/videos-level-7/level-7__hibernate-performance-tuning__part-1-eager-trap-and-n-plus-one.mp4",
+      "releaseTag": "videos-level-7",
+      "roadmapUrl": "https://ravishankar2463.github.io/java_hub/roadmap/level-7/hibernate-performance-tuning",
+      "branchName": "topic/level-7/hibernate-performance-tuning",
+      "renderedAt": "2026-11-29T08:45:56.823Z"
+    },
+    {
+      "chapterId": "level-7/hibernate-performance-tuning",
+      "level": "level-7",
+      "slug": "hibernate-performance-tuning",
+      "chapterTitle": "Hibernate Performance Tuning",
+      "partNumber": 2,
+      "totalParts": 5,
+      "partSlug": "part-2-fixing-n-plus-one",
+      "partTitle": "Fixing N+1 with JOIN FETCH, @EntityGraph & @BatchSize",
+      "format": "shorts",
+      "durationSec": 52.4,
+      "file": "level-7/hibernate-performance-tuning/part-2-fixing-n-plus-one.mp4",
+      "videoUrl": "https://github.com/ravishankar2463/java_hub_resources/releases/download/videos-level-7/level-7__hibernate-performance-tuning__part-2-fixing-n-plus-one.mp4",
+      "releaseTag": "videos-level-7",
+      "roadmapUrl": "https://ravishankar2463.github.io/java_hub/roadmap/level-7/hibernate-performance-tuning",
+      "branchName": "topic/level-7/hibernate-performance-tuning",
+      "renderedAt": "2026-11-29T08:47:22.678Z"
+    },
+    {
+      "chapterId": "level-7/hibernate-performance-tuning",
+      "level": "level-7",
+      "slug": "hibernate-performance-tuning",
+      "chapterTitle": "Hibernate Performance Tuning",
+      "partNumber": 3,
+      "totalParts": 5,
+      "partSlug": "part-3-bag-fetch-and-pagination",
+      "partTitle": "MultipleBagFetchException & Collection Pagination Traps",
+      "format": "shorts",
+      "durationSec": 54.8,
+      "file": "level-7/hibernate-performance-tuning/part-3-bag-fetch-and-pagination.mp4",
+      "videoUrl": "https://github.com/ravishankar2463/java_hub_resources/releases/download/videos-level-7/level-7__hibernate-performance-tuning__part-3-bag-fetch-and-pagination.mp4",
+      "releaseTag": "videos-level-7",
+      "roadmapUrl": "https://ravishankar2463.github.io/java_hub/roadmap/level-7/hibernate-performance-tuning",
+      "branchName": "topic/level-7/hibernate-performance-tuning",
+      "renderedAt": "2026-11-29T08:48:55.295Z"
+    },
+    {
+      "chapterId": "level-7/hibernate-performance-tuning",
+      "level": "level-7",
+      "slug": "hibernate-performance-tuning",
+      "chapterTitle": "Hibernate Performance Tuning",
+      "partNumber": 4,
+      "totalParts": 5,
+      "partSlug": "part-4-dto-projections-and-caching",
+      "partTitle": "DTO Projections & L1/L2 Caching Strategies",
+      "format": "shorts",
+      "durationSec": 51.9,
+      "file": "level-7/hibernate-performance-tuning/part-4-dto-projections-and-caching.mp4",
+      "videoUrl": "https://github.com/ravishankar2463/java_hub_resources/releases/download/videos-level-7/level-7__hibernate-performance-tuning__part-4-dto-projections-and-caching.mp4",
+      "releaseTag": "videos-level-7",
+      "roadmapUrl": "https://ravishankar2463.github.io/java_hub/roadmap/level-7/hibernate-performance-tuning",
+      "branchName": "topic/level-7/hibernate-performance-tuning",
+      "renderedAt": "2026-11-29T08:50:19.042Z"
+    },
+    {
+      "chapterId": "level-7/hibernate-performance-tuning",
+      "level": "level-7",
+      "slug": "hibernate-performance-tuning",
+      "chapterTitle": "Hibernate Performance Tuning",
+      "partNumber": 5,
+      "totalParts": 5,
+      "partSlug": "part-5-locking-strategies",
+      "partTitle": "Optimistic (@Version) vs Pessimistic Locking",
+      "format": "shorts",
+      "durationSec": 51.4,
+      "file": "level-7/hibernate-performance-tuning/part-5-locking-strategies.mp4",
+      "videoUrl": "https://github.com/ravishankar2463/java_hub_resources/releases/download/videos-level-7/level-7__hibernate-performance-tuning__part-5-locking-strategies.mp4",
+      "releaseTag": "videos-level-7",
+      "roadmapUrl": "https://ravishankar2463.github.io/java_hub/roadmap/level-7/hibernate-performance-tuning",
+      "branchName": "topic/level-7/hibernate-performance-tuning",
+      "renderedAt": "2026-11-29T08:51:43.664Z"
     },
     {
       "chapterId": "level-7/jdbc-and-connection-pooling",
